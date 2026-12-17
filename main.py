@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-ENTRY = "I swapped the month field for the minute field, so enjoy 44,640 copies of the same good news."
+ENTRY = "I set the cron to monthly, it ran every minute, and now the report is a 44,640 page autobiography of one month."
 
 PRIMARY = Path("/output/entry.txt")
 FALLBACK = Path("output/entry.txt")
